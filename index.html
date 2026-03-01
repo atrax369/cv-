@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rəman Abbasov</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Geist+Mono:wght@300;400;500&family=Geist:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-name">Rəman Abbasov</div>
+    <ul class="nav-links">
+      <li><a href="#story">hekayə</a></li>
+      <li><a href="#skills">bacarıqlar</a></li>
+      <li><a href="#terminal">terminal</a></li>
+      <li><a href="https://github.com/atrax369" target="_blank" class="nav-gh">atrax369 ↗</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-pre">Salam, mən</p>
+      <h1 class="hero-name">Abbasov Rəman<em></em></h1>
+      <p class="hero-line">
+        <span id="tw"></span><span class="cur">|</span>
+      </p>
+      <p class="hero-about">
+        Azərbaycanlı data analitiki və vizuallaşdırma həvəskarı
+      </p>
+      <div class="hero-btns">
+        <a href="#story" class="btn-main">Hekayəmi oxu</a>
+        <a href="https://github.com/atrax369" target="_blank" class="btn-sec">GitHub</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- HEKAYƏ -->
+  <section id="story" class="wrap">
+    <div class="reveal">
+      <span class="sec-tag">/ 01 hekayə</span>
+      <h2 class="sec-title">Özüm haqqında<br/><em>açıq danışım</em></h2>
+    </div>
+
+    <div class="story-grid">
+
+      <div class="story-card big reveal" style="transition-delay:.1s">
+        <p class="sc-label">Başlanğıc</p>
+        <p class="sc-text">
+          2008-ci ildə Sabirabadda doğuldum. Kiçik bir şəhər, böyük maraqlar.
+          Orta məktəbdən riyaziyyat həmişə mənim dilimdə danışırdı —
+          hər problemi bir tapmaca kimi görürdüm.
+        </p>
+      </div>
+
+      <div class="story-card reveal" style="transition-delay:.18s">
+        <p class="sc-label">İndi harada?</p>
+        <p class="sc-text">
+          ADNSU-da Kompüter Elmləri oxuyuram.
+          
+        </p>
+        <div class="sc-badge">ADNSU · 2025 →</div>
+      </div>
+
+      <div class="story-card reveal" style="transition-delay:.26s">
+        <p class="sc-label">Nə istəyirəm?</p>
+        <p class="sc-text">
+          Məlumatın arxasındakı məntiqi vizuallaşdırıram. Rəqəmləri sadəcə oxunmur, həm də düzgün qərarlar üçün interpretasiya edirəm.
+        </p>
+      </div>
+
+      <div class="story-card wide reveal" style="transition-delay:.34s">
+        <p class="sc-label">Bir az şəxsi</p>
+        <p class="sc-text">
+          Qrafik dizaynla da maraqlanıram — bu, datanı daha gözəl
+          göstərməyə kömək edir. Komandada işləməyi sevirəm,
+          amma tənha problem həll etməkdən də zövq alıram.
+          Hər zaman öyrənmək istəyirəm.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BACARIQLAR -->
+  <section id="skills" class="wrap">
+    <div class="reveal">
+      <span class="sec-tag">/ 02 bacarıqlar</span>
+      <h2 class="sec-title">Nə <em>bilirik</em>,<br/>nə öyrənirəm.</h2>
+    </div>
+
+    <div class="skills-layout">
+
+      <div class="skill-block reveal" style="transition-delay:.1s">
+        <h3 class="sb-title">Proqramlaşdırma</h3>
+        <div class="skill-list">
+          <div class="skill-item">
+            <span class="si-name">Python</span>
+            <span class="si-note">data analizi üçün</span>
+            <div class="si-bar"><div class="si-fill" data-w="82"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="si-name">SQL</span>
+            <span class="si-note">verilənlər bazası</span>
+            <div class="si-bar"><div class="si-fill" data-w="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="si-name">C / C++</span>
+            <span class="si-note">tədris üçün</span>
+            <div class="si-bar"><div class="si-fill" data-w="65"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="si-name">HTML · CSS · JS</span>
+            <span class="si-note">bu sayt kimi 😄</span>
+            <div class="si-bar"><div class="si-fill" data-w="78"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="si-name">Excel</span>
+            <span class="si-note">analiz & pivot</span>
+            <div class="si-bar"><div class="si-fill" data-w="88"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-block reveal" style="transition-delay:.2s">
+        <h3 class="sb-title">Harda rahatam?</h3>
+        <div class="comfort-list">
+          <div class="comfort-item">
+            <div class="ci-icon">🧩</div>
+            <div class="ci-text">
+              <strong>Analitik düşüncə</strong>
+              <span>Problemi hissələrə bölüb həll etmək</span>
+            </div>
+          </div>
+          <div class="comfort-item">
+            <div class="ci-icon">🎨</div>
+            <div class="ci-text">
+              <strong>Qrafik dizayn</strong>
+              <span>Datanı vizual dillə anlatmaq</span>
+            </div>
+          </div>
+          <div class="comfort-item">
+            <div class="ci-icon">🤝</div>
+            <div class="ci-text">
+              <strong>Komanda işi</strong>
+              <span>Birlikdə daha çox şey olur</span>
+            </div>
+          </div>
+          <div class="comfort-item">
+            <div class="ci-icon">📊</div>
+            <div class="ci-text">
+              <strong>Data vizuallaşdırma</strong>
+              <span>Rəqəmləri hekayəyə çevirmək</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-block reveal" style="transition-delay:.3s">
+        <h3 class="sb-title">Alətlər</h3>
+        <div class="tool-grid">
+          <span class="tool">Figma</span>
+          <span class="tool">Tableau</span>
+          <span class="tool">Power BI</span>
+          <span class="tool">Matplotlib</span>
+          <span class="tool">Pandas</span>
+          <span class="tool">VS Code</span>
+          <span class="tool">Git</span>
+          <span class="tool">Canva</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TERMİNAL -->
+  <section id="terminal" class="wrap">
+    <div class="reveal">
+      <span class="sec-tag">/ 03 əlaqə</span>
+      <h2 class="sec-title">Söhbət <em>edək.</em></h2>
+    </div>
+
+    <div class="terminal-box reveal">
+      <div class="t-bar">
+        <div class="t-circles">
+          <span class="tc red"></span>
+          <span class="tc yellow"></span>
+          <span class="tc green"></span>
+        </div>
+        <span class="t-label">reman ~ terminal</span>
+      </div>
+      <div id="t-out">
+        <div class="tl tm">Salam! "Əlaqə" yazıb Enter basın.</div>
+      </div>
+      <div class="t-row">
+        <span class="t-ps">reman ❯</span>
+        <input id="t-in" type="text" placeholder="əmr daxil edin..."
+               autocomplete="off" spellcheck="false"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-wrap">
+      <p class="ft-name">Rəman Abbasov</p>
+      <p class="ft-copy">2025 · Bakı · ADNSU</p>
+      <a href="https://github.com/atrax369" target="_blank" class="ft-link">github ↗</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
